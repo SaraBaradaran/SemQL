@@ -96,6 +96,4 @@ where
         )
     )
 
-select derived.getName(),
-       base.getLocation(),
-       derived.getLocation()
+select derived.getName(), base.getLocation(), derived.getLocation()
